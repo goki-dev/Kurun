@@ -23,8 +23,15 @@ const GAMES = [
     color: '#ff8a3d',
     status: 'live',
   },
+  {
+    // Change status to 'live' once the web build is at this url.
+    title: 'Monster Maker',
+    url: 'https://goki-dev.github.io/MonsterMaker/',
+    image: 'assets/monster-maker.jpg',
+    color: '#7b4fd0',
+    status: 'soon',
+  },
   // Placeholders: turn one into a real game when it's ready
   // (give it a title, url and image, and set status: 'live').
-  { title: 'Coming soon', icon: '🎨', color: '#1fb978', status: 'soon' },
   { title: 'Coming soon', icon: '🦄', color: '#ff4d6d', status: 'soon' },
 ];
